@@ -1,21 +1,36 @@
 # 알고리즘 풀이와 수업 실습
 
-문제 하나 또는 실습 하나가 독립된 소스 파일입니다. 알고리즘 과제는 C·C++, 백준 풀이는 Java, 데이터 분석 실습은 Python으로 작성했습니다.
+[백준 Java 풀이](Class3)와 [C·C++ 알고리즘 과제](Algorithm_2022)는 문제별로 파일을 골라 실행합니다. 데이터 분석과 네트워크 실습도 함께 정리했습니다.
 
-| 경로 | 읽을 수 있는 내용 |
+| 경로 | 예제 |
 | --- | --- |
-| [Algorithm_2022](Algorithm_2022) | N-Queen, 그래프 이분할 등 C·C++ 알고리즘 과제 |
-| [Class3](Class3) | 백준 문제 번호별 Java 풀이. [1003번](Class3/Baekjoon_1003_20230228.java)은 피보나치 호출 횟수를 배열에 보관하고, [1260번](Class3/Baekjoon_1260_20230411.java)은 스택과 큐를 사용해 그래프를 순회합니다. |
-| [Data Science_2023](Data%20Science_2023) | Python 실습. [학기 프로젝트](Data%20Science_2023/Termproject.py)에서는 pandas와 scikit-learn을 사용합니다. |
+| [Class3](Class3) | [1003번](Class3/Baekjoon_1003_20230228.java)은 피보나치 함수에서 0과 1이 호출되는 횟수를 배열에 저장합니다. [1260번](Class3/Baekjoon_1260_20230411.java)은 스택과 큐를 사용해 그래프를 순회합니다. |
+| [Algorithm_2022](Algorithm_2022) | [N-Queen](Algorithm_2022/Nqueen.c), [그래프 이분할](Algorithm_2022/two-color%20graph.c) |
+| [Data Science_2023](Data%20Science_2023) | Python 실습과 pandas, scikit-learn을 사용한 [학기 프로젝트](Data%20Science_2023/Termproject.py) |
 | [NW_2022](NW_2022) | 네트워크 수업의 JAR 파일 |
 
-## Java 풀이 실행 예시
+## 백준 1003번 실행하기
 
-JDK가 있는 환경에서 `Class3/Baekjoon_1003_20230228.java`를 빈 작업 폴더에 `Main.java`로 복사한 뒤 실행합니다. 이 파일에서 선언한 공개 클래스 이름은 `Main`입니다.
+JDK가 설치된 환경에서 `Class3/Baekjoon_1003_20230228.java`를 빈 폴더에 `Main.java`로 복사합니다. 파일에 선언된 공개 클래스 이름이 `Main`이어서 파일명도 같아야 합니다. 복사한 폴더에서 아래 명령을 실행합니다.
 
 ```sh
 javac Main.java
 java Main
 ```
 
-첫 줄에 테스트 개수, 이후 줄마다 피보나치 인덱스를 입력합니다. 예를 들어 `1`과 `3`을 차례로 입력하면 `1 2`가 출력됩니다.
+첫 줄에는 테스트 개수를, 이후에는 한 줄에 하나씩 피보나치 인덱스를 입력합니다.
+
+```text
+3
+0
+1
+3
+```
+
+각 줄에 0과 1이 호출되는 횟수가 차례로 출력됩니다.
+
+```text
+1 0
+0 1
+1 2
+```
